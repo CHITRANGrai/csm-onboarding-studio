@@ -1,0 +1,27 @@
+:root { --ink:#14221f; --muted:#5d6b66; --line:#d7e4df; --paper:#f3f7f5; --card:#fff; --teal:#0e3b36; --accent:#d86b2a; --stuck:#9f2d2d; --ok:#1f6b4a; font-family:Figtree,sans-serif; color:var(--ink); background:var(--paper); }
+* { box-sizing:border-box; }
+body { margin:0; }
+button, select { font:inherit; }
+.app { max-width:1240px; margin:0 auto; padding:28px 20px 70px; }
+h1 { font-family:Literata,serif; font-size:38px; margin:0; color:var(--teal); }
+.eyebrow { letter-spacing:.14em; text-transform:uppercase; font-size:12px; color:var(--muted); }
+.lede { max-width:740px; color:var(--muted); }
+.kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:18px 0; }
+.kpi, .card { background:var(--card); border:1px solid var(--line); border-radius:16px; }
+.kpi { padding:14px; }
+.kpi span { color:var(--muted); font-size:12px; display:block; }
+.kpi strong { font-size:24px; }
+.board { display:grid; grid-template-columns:repeat(8, minmax(150px, 1fr)); gap:8px; overflow-x:auto; padding-bottom:8px; }
+.col { background:#e7f0ec; border-radius:14px; padding:8px; min-height:280px; }
+.col h2 { font-size:13px; margin:4px 4px 8px; }
+.card-btn, .detail { width:100%; text-align:left; border:1px solid var(--line); background:white; border-radius:12px; padding:8px; margin-bottom:8px; cursor:pointer; }
+.card-btn.on { outline:2px solid var(--teal); }
+.stuck { color:var(--stuck); font-size:12px; font-weight:700; }
+.ok { color:var(--ok); font-size:12px; font-weight:700; }
+.layout { display:grid; grid-template-columns:1.4fr .8fr; gap:12px; margin-top:12px; }
+.detail { cursor:default; padding:16px; }
+.detail h3 { font-family:Literata,serif; margin:0 0 6px; }
+.check { display:flex; justify-content:space-between; gap:8px; padding:6px 0; border-bottom:1px solid var(--line); font-size:14px; }
+button.advance { background:var(--teal); color:white; border:0; border-radius:999px; padding:10px 14px; cursor:pointer; }
+.note { color:var(--muted); font-size:13px; }
+@media (max-width:900px) { .kpis, .layout { grid-template-columns:1fr; } }
